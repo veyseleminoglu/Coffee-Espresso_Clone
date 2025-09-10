@@ -20,6 +20,3 @@ This is a **Coffee Shop / Espresso Landing Page** built using HTML, CSS, and Jav
 - **CSS3** (Flexbox, Grid, Responsive Design)  
 - **JavaScript (ES6)**  
 - **Font Awesome Icons**  
-
-## 📁 Project Structure  
-
